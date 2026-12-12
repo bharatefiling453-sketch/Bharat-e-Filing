@@ -3,7 +3,6 @@
   var root = document.getElementById("bef-fastds");
   if (!root) return;
   var WA_NUMBER = "919351466977";
-  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   window.dataLayer = window.dataLayer || [];
   function track(event, params) {
     var p = { event: event, service: "fast-ds-2026" };
@@ -15,78 +14,38 @@
     if (t) track("cta_click", { location: t.getAttribute("data-fd-track") });
   });
 
-  /* ---- Countdown to 31 December 2026, 23:59:59 IST ---- */
-  var DEADLINE = Date.UTC(2026, 11, 31, 18, 29, 59); // 23:59:59 IST = 18:29:59 UTC
-  var cd = root.querySelector("[data-fd-countdown]");
-  function pad(n) {
-    return String(n).padStart(2, "0");
+  /* ---- Days left to 31 December 2026, 23:59:59 IST ---- */
+  var DEADLINE = Date.UTC(2026, 11, 31, 18, 29, 59);
+  var daysEl = root.querySelector("[data-fd-days]");
+  function days() {
+    if (!daysEl) return;
+    var d = Math.ceil(Math.max(0, DEADLINE - Date.now()) / 86400000);
+    daysEl.textContent = d > 1 ? d + " days left" : d === 1 ? "1 day left" : "Closed";
   }
-  function tick() {
-    if (!cd) return;
-    var ms = Math.max(0, DEADLINE - Date.now());
-    var parts = [Math.floor(ms / 86400000), Math.floor(ms / 3600000) % 24, Math.floor(ms / 60000) % 60, Math.floor(ms / 1000) % 60];
-    var b = cd.querySelectorAll("b");
-    parts.forEach(function (v, i) {
-      var s = pad(v);
-      if (b[i] && b[i].textContent !== s) b[i].textContent = s;
-    });
-    cd.setAttribute("aria-label", parts[0] + " days " + parts[1] + " hours left to file FAST-DS Form 1");
-  }
-  tick();
-  setInterval(tick, 1000);
+  days();
+  setInterval(days, 60000);
 
-  /* ---- Reveal on scroll and count-up numbers ---- */
-  var reveals = root.querySelectorAll(".fd-reveal");
-  var counters = root.querySelectorAll("[data-fd-count]");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(
+  /* ---- Section nav: highlight the section in view ---- */
+  var navLinks = Array.prototype.slice.call(root.querySelectorAll(".fd-localnav ul a"));
+  if ("IntersectionObserver" in window && navLinks.length) {
+    var spy = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (en) {
           if (!en.isIntersecting) return;
-          en.target.classList.add("is-in");
-          io.unobserve(en.target);
+          navLinks.forEach(function (a) {
+            var on = a.getAttribute("href") === "#" + en.target.id;
+            a.classList.toggle("is-active", on);
+            if (on) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
         });
       },
-      { rootMargin: "0px 0px -8% 0px" },
+      { rootMargin: "-45% 0px -50% 0px" },
     );
-    reveals.forEach(function (el) {
-      io.observe(el);
+    navLinks.forEach(function (a) {
+      var sec = root.querySelector(a.getAttribute("href"));
+      if (sec) spy.observe(sec);
     });
-    if (!calm) {
-      var cio = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (!en.isIntersecting) return;
-          cio.unobserve(en.target);
-          var el = en.target,
-            to = Number(el.getAttribute("data-fd-count")),
-            t0 = null;
-          var step = function (t) {
-            if (t0 === null) t0 = t;
-            var k = Math.min(1, (t - t0) / 1200);
-            el.textContent = String(Math.round(to * (1 - Math.pow(1 - k, 3))));
-            if (k < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-        });
-      });
-      counters.forEach(function (el) {
-        cio.observe(el);
-      });
-    }
-  } else {
-    reveals.forEach(function (el) {
-      el.classList.add("is-in");
-    });
-  }
-
-  /* ---- WhatsApp chat demo: replay every 14 seconds ---- */
-  var chat = root.querySelector("[data-fd-chat]");
-  if (chat && !calm) {
-    setInterval(function () {
-      var fresh = chat.cloneNode(true);
-      chat.parentNode.replaceChild(fresh, chat);
-      chat = fresh;
-    }, 14000);
   }
 
   /* ---- Money formatting (input in ₹ lakh) ---- */
@@ -142,8 +101,8 @@
       row("Category B (flat fee)", B > 0 ? (okB ? money(payB) : "Not eligible") : "—"),
       row("Total under FAST-DS", money(total)),
       row("Under the Black Money Act", money(bma)),
-      row("You could save", money(save), "fd-save"),
-      row("Our fee", f ? rupees(f) + " + GST" : "Custom quote", "fd-fee"),
+      row("You could save", money(save), "is-key"),
+      row("Our fee", f ? rupees(f) + " + GST" : "Custom quote"),
     ].join("");
   }
   if (cA) {
@@ -202,14 +161,12 @@
       setErr("fd-name-err", nameOk ? "" : "Please enter your name.", f.name);
       setErr("fd-phone-err", phoneOk ? "" : "Please enter a valid mobile number.", f.phone);
       setErr("fd-company-err", f.company.value ? "" : "Please select your company.", f.company);
-      setErr("fd-status-err", f.status.value ? "" : "Please select how you filed your ITR.", f.status);
       setErr("fd-value-err", f.value.value ? "" : "Please select a value range.", f.value);
       setErr("fd-hold-err", holds.length ? "" : "Please pick at least one.", null);
       if (!nameOk) bad = f.name;
       else if (!phoneOk) bad = f.phone;
       else if (!f.company.value) bad = f.company;
       else if (!holds.length) bad = form.querySelector("input[name='hold[]']");
-      else if (!f.status.value) bad = f.status;
       else if (!f.value.value) bad = f.value;
       if (bad) {
         bad.focus();
@@ -223,12 +180,9 @@
         "Company: " + f.company.value,
         "Broker: " + (f.broker.value || "Not selected"),
         "Holdings: " + holds.join(", "),
-        "ITR status: " + f.status.value,
+        "ITR filed as: " + (f.status.value || "Not selected"),
         "Value on 31 Mar 2026: " + f.value.value,
-        "Perquisite taxed in Form 16: " + (f.taxed.value || "Not selected"),
-        "Missing from Schedule FA: " + (f.years.value || "Not selected"),
       ];
-      if (f.note.value.trim()) lines.push("Note: " + f.note.value.trim());
       lines.push("", "(Sent from the FAST-DS 2026 page, bharatefiling.com)");
       var msg = lines.join("\n");
       var url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);

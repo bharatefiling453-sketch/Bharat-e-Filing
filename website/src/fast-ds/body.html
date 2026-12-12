@@ -1,754 +1,375 @@
 <div id="bef-fastds">
-  <!-- Icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="fd-i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
     <symbol id="fd-i-check" viewBox="0 0 20 20"><path d="M5 10.5l3 3L15 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="fd-i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6.5h17v11h-17z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 7l8 6 8-6"/></symbol>
-    <symbol id="fd-i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
   </svg>
 
-  <!-- ================= TOP STRIP ================= -->
-  <div class="fd-top">
-    <div class="fd-wrap">
-      <span><strong>FAST-DS 2026 closes on 31 December 2026.</strong> No declaration can be filed after this date.</span>
-      <a href="#fd-consult">Get a free eligibility check</a>
-    </div>
-  </div>
-
-  <!-- ================= HEADER ================= -->
+  <!-- ===== Header ===== -->
   <header class="fd-header">
     <div class="fd-wrap">
-      <a class="fd-logo" href="https://www.bharatefiling.com/" aria-label="Bharat e-Filing home"><img src="{{LOGO}}" width="126" height="39" alt="Bharat e-Filing" /></a>
-      <ul class="fd-nav">
-        <li><a href="#fd-eligibility">Eligibility</a></li>
-        <li><a href="#fd-calculator">Calculator</a></li>
-        <li><a href="#fd-rsu">RSUs &amp; ESOPs</a></li>
-        <li><a href="#fd-deadlines">Deadlines</a></li>
-        <li><a href="#fd-documents">Documents</a></li>
-        <li><a href="#fd-pricing">Pricing</a></li>
-        <li><a href="#fd-faqs">FAQs</a></li>
-      </ul>
-      <a class="fd-btn fd-btn--orange fd-shine" href="#fd-consult" data-fd-track="header_cta"><span class="fd-long">Free eligibility check</span><span class="fd-short">Free check</span></a>
+      <a class="fd-logo" href="https://www.bharatefiling.com/" aria-label="Bharat e-Filing home"><img src="{{LOGO}}" width="122" height="38" alt="Bharat e-Filing" /></a>
+      <nav class="fd-menu" aria-label="Primary">
+        <a href="https://www.bharatefiling.com/income-tax/">Income Tax</a>
+        <a href="https://www.bharatefiling.com/gst-registration/">GST</a>
+        <a href="https://www.bharatefiling.com/business-registration/">Start a Business</a>
+        <a href="https://www.bharatefiling.com/compliance/">Compliance</a>
+      </nav>
+      <a class="fd-login fd-shine" href="https://www.bharatefiling.com/my-account/">Log in</a>
     </div>
   </header>
 
-  <main>
-    <!-- ================= HERO ================= -->
+  <!-- ===== Section nav ===== -->
+  <nav class="fd-localnav" aria-label="On this page">
+    <div class="fd-wrap">
+      <a class="fd-localnav__title" href="#fd-top">FAST-DS 2026</a>
+      <ul>
+        <li><a href="#fd-pricing">Pricing</a></li>
+        <li><a href="#fd-eligibility">Eligibility</a></li>
+        <li><a href="#fd-cost">Cost</a></li>
+        <li><a href="#fd-rsu">RSUs &amp; ESOPs</a></li>
+        <li><a href="#fd-deadlines">Deadlines</a></li>
+        <li><a href="#fd-documents">Documents</a></li>
+        <li><a href="#fd-faqs">FAQs</a></li>
+      </ul>
+      <a class="fd-btn fd-btn--cta fd-btn--sm fd-shine" href="#fd-consult" data-fd-track="nav_cta">Free check</a>
+    </div>
+  </nav>
+
+  <main id="fd-top">
+    <!-- ===== 1. Heading + direct answer ===== -->
     <section class="fd-hero" aria-labelledby="fd-h1">
       <div class="fd-wrap">
-        <div>
-          <ol class="fd-crumbs" aria-label="Breadcrumb">
-            <li><a href="https://www.bharatefiling.com/">Home</a></li>
-            <li><a href="https://www.bharatefiling.com/income-tax/">Income Tax</a></li>
-            <li aria-current="page">FAST-DS 2026</li>
+        <ol class="fd-crumbs" aria-label="Breadcrumb">
+          <li><a href="https://www.bharatefiling.com/">Home</a></li>
+          <li><a href="https://www.bharatefiling.com/income-tax/">Income Tax</a></li>
+          <li aria-current="page">FAST-DS 2026</li>
+        </ol>
+        <span class="fd-eyebrow">Foreign Assets Disclosure Scheme</span>
+        <h1 id="fd-h1">FAST-DS 2026: declare foreign <span class="fd-hl">RSUs and assets</span></h1>
+        <p class="fd-answer">
+          Declare foreign assets missing from your ITR by 31 December 2026. Assets from taxed income cost a flat ₹1 lakh; undisclosed income
+          costs 60%. You get immunity under the Black Money Act.
+        </p>
+        <div class="fd-btns">
+          <a class="fd-btn fd-btn--navy" href="#fd-consult" data-fd-track="hero_cta">Free eligibility check</a>
+          <a class="fd-btn fd-btn--line" href="#fd-pricing" data-fd-track="hero_pricing">See pricing</a>
+        </div>
+        <p class="fd-days"><span class="fd-dot" aria-hidden="true"></span>Last date 31 Dec 2026 · <b data-fd-days>—</b></p>
+      </div>
+    </section>
+
+    <!-- Key numbers -->
+    <div class="fd-wrap">
+      <ul class="fd-nums" aria-label="FAST-DS 2026 key numbers">
+        <li><b>₹1 lakh</b><span>Category B, flat</span></li>
+        <li><b>60%</b><span>Category A</span></li>
+        <li><b>₹5 crore</b><span>Category B limit</span></li>
+        <li><b>31 Dec</b><span>Last date</span></li>
+      </ul>
+    </div>
+
+    <!-- ===== 2. Contact ===== -->
+    <section class="fd-section" id="fd-consult" aria-labelledby="fd-h-consult">
+      <div class="fd-wrap fd-contact">
+        <div class="fd-contact__copy">
+          <span class="fd-eyebrow">Free consultation</span>
+          <h2 id="fd-h-consult">Check your eligibility <span class="fd-hl">free.</span></h2>
+          <p>A CA tells you your category and exact cost, on WhatsApp.</p>
+          <ol class="fd-steps">
+            <li><strong>Share a few details</strong><span>Company, broker and holdings.</span></li>
+            <li><strong>Get your category</strong><span>A or B, with the cost.</span></li>
+            <li><strong>We file Form 1</strong><span>Well before 31 December.</span></li>
           </ol>
-          <span class="fd-eyebrow">Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026</span>
-          <h1 id="fd-h1">FAST-DS 2026: declare foreign <span class="fd-hl">RSUs, ESOPs &amp; assets</span> before 31 December</h1>
-          <p class="fd-answer">
-            FAST-DS 2026 is a one-time scheme to declare foreign assets or income missing from your ITR. Assets bought from income already taxed in
-            India cost a <strong>flat ₹1 lakh</strong> (up to ₹5 crore). Undisclosed assets or income cost <strong>60%</strong> (up to ₹1 crore).
-            Either way, you get immunity under the Black Money Act.
-          </p>
-          <div class="fd-countdown" role="timer" aria-live="off">
-            <p class="fd-countdown__label"><strong>Last date: 31 Dec 2026</strong>Time left to file Form 1</p>
-            <div class="fd-cd" data-fd-countdown>
-              <span><b>--</b><small>days</small></span><span><b>--</b><small>hrs</small></span><span><b>--</b><small>min</small></span><span><b>--</b><small>sec</small></span>
-            </div>
-          </div>
-          <div class="fd-btns">
-            <a class="fd-btn fd-btn--orange fd-shine" href="#fd-consult" data-fd-track="hero_cta">Check my eligibility free</a>
-            <a class="fd-btn fd-btn--wa" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="hero_whatsapp"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>Chat on WhatsApp</a>
-          </div>
-          <ul class="fd-trust">
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>CA-led filing of Form 1</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>RSU, ESOP &amp; ESPP specialists</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Fixed fee, no surprises</li>
-          </ul>
-        </div>
-
-        <div class="fd-hero__media" aria-hidden="true">
-          <div class="fd-float fd-float--a"><small>Category B fee</small><strong>₹1 lakh flat</strong></div>
-          <div class="fd-float fd-float--b"><small>Immunity</small><strong>Black Money Act ✓</strong></div>
-          <div class="fd-phone">
-            <div class="fd-phone__screen">
-              <div class="fd-phone__bar">
-                <span class="fd-phone__avatar">{{MARK}}</span>
-                <span><strong>Bharat e-Filing</strong><small><i class="fd-online"></i>online · replies in minutes</small></span>
-              </div>
-              <div class="fd-chat" data-fd-chat>
-                <p class="fd-msg fd-msg--me" style="--d:.4s">Hi! I have RSUs with Schwab. Never shown in Schedule FA 😟<time>10:02</time></p>
-                <p class="fd-msg" style="--d:1.6s">No worries. Was the RSU perquisite taxed in your Form 16?<time>10:02</time></p>
-                <p class="fd-msg fd-msg--me" style="--d:2.8s">Yes, every vest.<time>10:03</time></p>
-                <p class="fd-msg" style="--d:4.2s">Then the shares likely fall in <b>Category B</b>: a flat <b>₹1 lakh</b> for all assets up to ₹5 crore ✅<time>10:03</time></p>
-                <p class="fd-msg" style="--d:5.6s">Send your Schwab statement and Form 16. We’ll value it as on 31 March 2026 📎<time>10:04</time></p>
-                <p class="fd-msg fd-msg--me" style="--d:7s">Sending now 👍<time>10:04</time></p>
-                <p class="fd-msg fd-typing" style="--d:8s"><i></i><i></i><i></i></p>
-              </div>
-            </div>
+          <div class="fd-alt">
+            <a class="fd-btn fd-btn--wa fd-btn--sm" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="contact_whatsapp"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-wa" /></svg>WhatsApp us</a>
+            <a href="#fd-email" data-fd-track="contact_email">Email documents</a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ================= STATS ================= -->
-    <section class="fd-section fd-grey" aria-label="FAST-DS 2026 key numbers" style="padding-top:40px;padding-bottom:40px">
-      <div class="fd-wrap">
-        <ul class="fd-stats">
-          <li class="fd-reveal"><b>₹<span data-fd-count="1">1</span> lakh</b><span>Flat fee for all assets in Category B</span></li>
-          <li class="fd-reveal"><b>₹<span data-fd-count="5">5</span> crore</b><span>Category B limit, all assets together</span></li>
-          <li class="fd-reveal"><b><span data-fd-count="60">60</span>%</b><span>Category A cost, against 120% under the Black Money Act</span></li>
-          <li class="fd-reveal"><b><span data-fd-count="31">31</span> Dec</b><span>2026, the last date to file Form 1</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= QUICK ANSWERS ================= -->
-    <section class="fd-section" id="fd-quick" aria-labelledby="fd-h-quick">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">FAST-DS in 60 seconds</span>
-          <h2 id="fd-h-quick">Every key question, <span class="fd-hl">one-line answers.</span></h2>
-        </div>
-        <ul class="fd-qa">
-          <li><strong>What is FAST-DS 2026?</strong><span>A one-time scheme to declare unreported foreign assets or income at a fixed cost, with immunity.</span></li>
-          <li><strong>Which law?</strong><span>Chapter IV (sections 130 to 144) of the Finance Act, 2026, and the FAST-DS Rules, 2026.</span></li>
-          <li><strong>When did it start?</strong><span>16 August 2026.</span></li>
-          <li><strong>Last date?</strong><span>31 December 2026. No declaration after that.</span></li>
-          <li><strong>Valuation date?</strong><span>31 March 2026, for both value and exchange rate.</span></li>
-          <li><strong>Category A cost?</strong><span>30% tax + 30% additional amount = 60% of the value, up to ₹1 crore.</span></li>
-          <li><strong>Category B cost?</strong><span>One flat ₹1 lakh for all assets and all years, up to ₹5 crore.</span></li>
-          <li><strong>What do I get?</strong><span>Immunity from further tax, penalty and prosecution under the Black Money Act.</span></li>
-          <li><strong>How is it filed?</strong><span>Form 1 online on the income tax e-filing portal; fully faceless.</span></li>
-          <li><strong>Is it confidential?</strong><span>Yes, as confidential as your income tax return.</span></li>
-          <li><strong>USD rate to use?</strong><span>₹94.6543 per US dollar (RBI reference rate published 30 March 2026).</span></li>
-          <li><strong>Foreign tax credit?</strong><span>Not available inside the scheme.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= FREE CONSULTATION (BIG) ================= -->
-    <section class="fd-section fd-grey" id="fd-consult" aria-labelledby="fd-h-consult">
-      <div class="fd-wrap">
-        <div class="fd-consult fd-reveal">
-          <div class="fd-consult__grid">
-            <div class="fd-consult__copy">
-              <span class="fd-eyebrow" style="color:#ffb25e">Free consultation</span>
-              <h2 id="fd-h-consult">Free FAST-DS eligibility check <span>on WhatsApp.</span></h2>
-              <p>Fill in a few details. We turn them into one WhatsApp message to our CA team, and you get a clear answer: eligible or not, which category, and the exact cost.</p>
-              <ul class="fd-ticks">
-                <li>Category A or B, decided for your RSUs, ESOPs, ESPP and accounts</li>
-                <li>Government amount and our fee, worked out upfront</li>
-                <li>Form 1 filed well before 31 December 2026</li>
-                <li>Hindi or English, by a CA</li>
-              </ul>
-              <div class="fd-qr-inline">
-                <div class="fd-qr">{{QR}}<span class="fd-qr__logo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-wa" /></svg></span></div>
-                <div><strong>Scan to chat on WhatsApp</strong><span>+91 93514 66977 · or fill the form</span></div>
+        <div class="fd-card">
+          <h3>Free eligibility check</h3>
+          <p>Opens WhatsApp with your details.</p>
+          <form id="fd-form" novalidate>
+            <div class="fd-two">
+              <div class="fd-field">
+                <label for="fd-name">Name</label>
+                <input id="fd-name" name="name" type="text" autocomplete="name" required aria-describedby="fd-name-err" />
+                <p class="fd-err" id="fd-name-err" aria-live="polite"></p>
+              </div>
+              <div class="fd-field">
+                <label for="fd-phone">Mobile</label>
+                <input id="fd-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="fd-phone-err" />
+                <p class="fd-err" id="fd-phone-err" aria-live="polite"></p>
               </div>
             </div>
-
-            <div class="fd-form">
-              <h3>Tell us about your foreign assets</h3>
-              <p>Takes 60 seconds. Opens WhatsApp with your details ready to send.</p>
-              <form id="fd-form" novalidate>
-                <div class="fd-grid2">
-                  <div class="fd-field">
-                    <label for="fd-name">Full name *</label>
-                    <input id="fd-name" name="name" type="text" autocomplete="name" required aria-describedby="fd-name-err" />
-                    <p class="fd-err" id="fd-name-err" aria-live="polite"></p>
-                  </div>
-                  <div class="fd-field">
-                    <label for="fd-phone">Mobile / WhatsApp *</label>
-                    <input id="fd-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210" required aria-describedby="fd-phone-err" />
-                    <p class="fd-err" id="fd-phone-err" aria-live="polite"></p>
-                  </div>
-                </div>
-                <div class="fd-grid2">
-                  <div class="fd-field">
-                    <label for="fd-company">Which company are you with? *</label>
-                    <select id="fd-company" name="company" required aria-describedby="fd-company-err">
-                      <option value="">Select your company</option>
-                      <optgroup label="Big Tech">
-                        <option>Google</option><option>Microsoft</option><option>Amazon</option><option>Apple</option><option>Meta</option><option>Netflix</option><option>LinkedIn</option>
-                      </optgroup>
-                      <optgroup label="Software and cloud">
-                        <option>Adobe</option><option>Salesforce</option><option>Oracle</option><option>SAP</option><option>ServiceNow</option><option>Workday</option><option>Intuit</option><option>Atlassian</option><option>VMware / Broadcom</option><option>Uber</option><option>PayPal</option><option>Visa</option><option>Mastercard</option><option>Expedia</option><option>Walmart Global Tech</option>
-                      </optgroup>
-                      <optgroup label="Chips and hardware">
-                        <option>NVIDIA</option><option>Intel</option><option>Qualcomm</option><option>AMD</option><option>Micron</option><option>Texas Instruments</option><option>Cisco</option><option>Dell</option><option>HP / HPE</option><option>IBM</option><option>Applied Materials</option><option>Analog Devices</option>
-                      </optgroup>
-                      <optgroup label="Banks and finance">
-                        <option>Goldman Sachs</option><option>JPMorgan Chase</option><option>Morgan Stanley</option><option>American Express</option><option>Wells Fargo</option><option>Citi</option><option>Bank of America</option><option>Deutsche Bank</option><option>Barclays</option><option>BlackRock</option><option>Fidelity Investments</option>
-                      </optgroup>
-                      <optgroup label="Other">
-                        <option>Accenture</option><option>Honeywell</option><option>GE</option><option>Siemens</option><option>Other company</option><option>Not employed / studied abroad</option>
-                      </optgroup>
-                    </select>
-                    <p class="fd-err" id="fd-company-err" aria-live="polite"></p>
-                  </div>
-                  <div class="fd-field">
-                    <label for="fd-broker">Broker / stock plan platform</label>
-                    <select id="fd-broker" name="broker">
-                      <option value="">Select broker</option>
-                      <option>Charles Schwab (Equity Awards)</option>
-                      <option>E*TRADE from Morgan Stanley</option>
-                      <option>Morgan Stanley at Work (Shareworks)</option>
-                      <option>Fidelity (NetBenefits / Stock Plan Services)</option>
-                      <option>Computershare</option>
-                      <option>Merrill (Bank of America)</option>
-                      <option>UBS One Source</option>
-                      <option>Global Shares (J.P. Morgan)</option>
-                      <option>Equiniti</option>
-                      <option>Carta</option>
-                      <option>Interactive Brokers</option>
-                      <option>Vested</option>
-                      <option>INDmoney</option>
-                      <option>Other broker</option>
-                      <option>No broker (bank account only)</option>
-                    </select>
-                  </div>
-                </div>
-                <fieldset>
-                  <legend>What do you hold or have earned abroad? *</legend>
-                  <div class="fd-chips" id="fd-holdings">
-                    <label><input type="checkbox" name="hold[]" value="RSUs" /><span><span class="fd-star">★</span>RSUs</span></label>
-                    <label><input type="checkbox" name="hold[]" value="ESOPs" /><span>ESOPs</span></label>
-                    <label><input type="checkbox" name="hold[]" value="ESPP shares" /><span>ESPP</span></label>
-                    <label><input type="checkbox" name="hold[]" value="Foreign bank account" /><span>Foreign bank account</span></label>
-                    <label><input type="checkbox" name="hold[]" value="US stocks / ETFs / funds (LRS)" /><span>US stocks / ETFs (LRS)</span></label>
-                    <label><input type="checkbox" name="hold[]" value="Studied or worked abroad" /><span>Studied / worked abroad</span></label>
-                    <label><input type="checkbox" name="hold[]" value="Foreign property" /><span>Foreign property</span></label>
-                    <label><input type="checkbox" name="hold[]" value="401(k) / pension / insurance" /><span>401(k) / pension</span></label>
-                    <label><input type="checkbox" name="hold[]" value="Gifted or inherited asset" /><span>Gift / inheritance</span></label>
-                    <label><input type="checkbox" name="hold[]" value="Dividends or sale gains not shown in ITR" /><span>Dividends / gains not in ITR</span></label>
-                  </div>
-                  <p class="fd-err" id="fd-hold-err" aria-live="polite"></p>
-                </fieldset>
-                <div class="fd-grid2">
-                  <div class="fd-field">
-                    <label for="fd-status">How did you file your ITR? *</label>
-                    <select id="fd-status" name="status" required aria-describedby="fd-status-err">
-                      <option value="">Select</option>
-                      <option>Resident, filed ITR but missed Schedule FA</option>
-                      <option>Resident, did not file ITR</option>
-                      <option>RNOR (returned to India recently)</option>
-                      <option>Non-resident now, was resident earlier</option>
-                      <option>Not sure</option>
-                    </select>
-                    <p class="fd-err" id="fd-status-err" aria-live="polite"></p>
-                  </div>
-                  <div class="fd-field">
-                    <label for="fd-value">Approx. value on 31 Mar 2026 *</label>
-                    <select id="fd-value" name="value" required aria-describedby="fd-value-err">
-                      <option value="">Select range</option>
-                      <option value="Up to ₹20 lakh">Up to ₹20 lakh</option>
-                      <option value="₹20 lakh to ₹1 crore">₹20 lakh to ₹1 crore</option>
-                      <option value="₹1 crore to ₹3 crore">₹1 crore to ₹3 crore</option>
-                      <option value="₹3 crore to ₹5 crore">₹3 crore to ₹5 crore</option>
-                      <option value="Above ₹5 crore">Above ₹5 crore</option>
-                      <option value="Not sure">Not sure</option>
-                    </select>
-                    <p class="fd-err" id="fd-value-err" aria-live="polite"></p>
-                  </div>
-                </div>
-                <div class="fd-grid2">
-                  <div class="fd-field">
-                    <label for="fd-taxed">Was the RSU / ESOP perquisite taxed in Form 16?</label>
-                    <select id="fd-taxed" name="taxed">
-                      <option value="">Select</option>
-                      <option>Yes, taxed in salary</option>
-                      <option>No / not sure</option>
-                      <option>Not applicable</option>
-                    </select>
-                  </div>
-                  <div class="fd-field">
-                    <label for="fd-years">Since when is it missing from Schedule FA?</label>
-                    <select id="fd-years" name="years">
-                      <option value="">Select</option>
-                      <option>Only FY 2025-26</option>
-                      <option>2 to 3 years</option>
-                      <option>4 to 6 years</option>
-                      <option>More than 6 years</option>
-                      <option>Never reported</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="fd-field">
-                  <label for="fd-note">Anything else? (optional)</label>
-                  <textarea id="fd-note" name="note" rows="2" placeholder="e.g. joint account with spouse, sold some shares in 2024"></textarea>
-                </div>
-                <button class="fd-btn fd-btn--wa fd-btn--block" type="submit"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>Review &amp; send on WhatsApp</button>
-                <p class="fd-note">Your details go only to our WhatsApp, after you confirm. Nothing is stored on this page.</p>
-              </form>
+            <div class="fd-two">
+              <div class="fd-field">
+                <label for="fd-company">Company</label>
+                <select id="fd-company" name="company" required aria-describedby="fd-company-err">
+                  <option value="">Select</option>
+                  <option>Google</option><option>Microsoft</option><option>Amazon</option><option>Apple</option><option>Meta</option><option>Adobe</option><option>Salesforce</option><option>Oracle</option><option>NVIDIA</option><option>Intel</option><option>Qualcomm</option><option>Cisco</option><option>Uber</option><option>Walmart Global Tech</option><option>Goldman Sachs</option><option>JPMorgan Chase</option><option>Morgan Stanley</option><option>American Express</option><option>Visa</option><option>PayPal</option><option>Intuit</option><option>ServiceNow</option><option>Atlassian</option><option>IBM</option><option>Dell</option><option>Other company</option><option>Studied / worked abroad</option>
+                </select>
+                <p class="fd-err" id="fd-company-err" aria-live="polite"></p>
+              </div>
+              <div class="fd-field">
+                <label for="fd-broker">Broker</label>
+                <select id="fd-broker" name="broker">
+                  <option value="">Select</option>
+                  <option>Charles Schwab</option><option>E*TRADE (Morgan Stanley)</option><option>Morgan Stanley at Work</option><option>Fidelity</option><option>Computershare</option><option>Merrill</option><option>UBS One Source</option><option>Global Shares</option><option>Interactive Brokers</option><option>Vested / INDmoney</option><option>Other</option><option>No broker</option>
+                </select>
+              </div>
             </div>
-          </div>
+            <fieldset>
+              <legend>You hold</legend>
+              <div class="fd-chips">
+                <label><input type="checkbox" name="hold[]" value="RSUs" /><span>RSUs</span></label>
+                <label><input type="checkbox" name="hold[]" value="ESOPs" /><span>ESOPs</span></label>
+                <label><input type="checkbox" name="hold[]" value="ESPP" /><span>ESPP</span></label>
+                <label><input type="checkbox" name="hold[]" value="Foreign bank account" /><span>Bank account</span></label>
+                <label><input type="checkbox" name="hold[]" value="US stocks (LRS)" /><span>US stocks</span></label>
+                <label><input type="checkbox" name="hold[]" value="Studied / worked abroad" /><span>Studied abroad</span></label>
+                <label><input type="checkbox" name="hold[]" value="Foreign property" /><span>Property</span></label>
+              </div>
+              <p class="fd-err" id="fd-hold-err" aria-live="polite"></p>
+            </fieldset>
+            <div class="fd-two">
+              <div class="fd-field">
+                <label for="fd-status">ITR filed as</label>
+                <select id="fd-status" name="status">
+                  <option value="">Select</option>
+                  <option>Resident</option><option>RNOR</option><option>Non-resident</option><option>Did not file</option><option>Not sure</option>
+                </select>
+              </div>
+              <div class="fd-field">
+                <label for="fd-value">Value on 31 Mar 2026</label>
+                <select id="fd-value" name="value" required aria-describedby="fd-value-err">
+                  <option value="">Select</option>
+                  <option>Up to ₹20 lakh</option><option>₹20 lakh – ₹1 crore</option><option>₹1 – 3 crore</option><option>₹3 – 5 crore</option><option>Above ₹5 crore</option>
+                </select>
+                <p class="fd-err" id="fd-value-err" aria-live="polite"></p>
+              </div>
+            </div>
+            <button class="fd-btn fd-btn--wa fd-btn--block" type="submit"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>Continue on WhatsApp</button>
+            <p class="fd-formnote">Sent only after you confirm. Nothing is stored.</p>
+          </form>
         </div>
       </div>
 
       <dialog class="fd-modal" id="fd-preview" aria-labelledby="fd-preview-title">
-        <div class="fd-modal__head">
-          <span class="fd-phone__avatar" aria-hidden="true">{{MARK}}</span>
-          <div><h3 id="fd-preview-title">Confirm your message</h3><small>To Bharat e-Filing · +91 93514 66977</small></div>
-        </div>
-        <div class="fd-modal__body"><pre id="fd-preview-text"></pre></div>
-        <div class="fd-modal__foot">
-          <button type="button" class="fd-btn fd-btn--line" data-fd-close>Edit details</button>
-          <a class="fd-btn fd-btn--wa" id="fd-confirm" href="https://wa.me/919351466977" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>Confirm &amp; open WhatsApp</a>
+        <div class="fd-modal__in">
+          <h3 id="fd-preview-title">Confirm your message</h3>
+          <p>To Bharat e-Filing on WhatsApp, +91 93514 66977</p>
+          <pre id="fd-preview-text"></pre>
+          <div class="fd-btns">
+            <button type="button" class="fd-btn fd-btn--line" data-fd-close>Edit</button>
+            <a class="fd-btn fd-btn--wa" id="fd-confirm" href="https://wa.me/919351466977" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>Confirm</a>
+          </div>
         </div>
       </dialog>
     </section>
 
-    <!-- ================= CALCULATOR ================= -->
-    <section class="fd-section" id="fd-calculator" aria-labelledby="fd-h-calc">
+    <!-- ===== 3. Pricing ===== -->
+    <section class="fd-section" id="fd-pricing" aria-labelledby="fd-h-price">
       <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">FAST-DS calculator</span>
-          <h2 id="fd-h-calc">What will FAST-DS <span class="fd-hl">cost you?</span></h2>
-          <p>Enter values as on 31 March 2026, in ₹ lakh. An estimate under section 133; we confirm the exact figure after reviewing your documents.</p>
+        <div class="fd-head fd-head--c">
+          <span class="fd-eyebrow">Pricing</span>
+          <h2 id="fd-h-price">Simple, <span class="fd-hl">fair</span> pricing.</h2>
+          <p>By the total value of your foreign assets.</p>
         </div>
-        <div class="fd-calc">
-          <div class="fd-card fd-card--line-o">
-            <div class="fd-field">
-              <label for="fd-c-b">Category B: assets bought from income already taxed in India, or earned while non-resident</label>
-              <div class="fd-inrow"><input id="fd-c-b" type="number" min="0" step="0.5" value="40" inputmode="decimal" /><em>₹ lakh</em></div>
-              <p class="fd-help">e.g. RSU / ESOP shares taxed in Form 16, savings from study or work abroad.</p>
-            </div>
-            <div class="fd-field">
-              <label for="fd-c-n">Number of such assets</label>
-              <input id="fd-c-n" type="number" min="0" max="50" step="1" value="2" inputmode="numeric" />
-              <p class="fd-help">Used only to compare with the Black Money Act penalty.</p>
-            </div>
-            <div class="fd-field">
-              <label for="fd-c-a">Category A: undisclosed foreign assets and income never taxed in India</label>
-              <div class="fd-inrow"><input id="fd-c-a" type="number" min="0" step="0.5" value="2" inputmode="decimal" /><em>₹ lakh</em></div>
-              <p class="fd-help">e.g. dividends, interest or sale gains abroad never shown in your ITR.</p>
-            </div>
-          </div>
-          <div class="fd-result" aria-live="polite">
-            <h3>Your FAST-DS estimate</h3>
-            <p class="fd-verdict" id="fd-c-verdict"></p>
-            <dl id="fd-c-out"></dl>
-            <p class="fd-small">Black Money Act figures use 30% tax + 90% penalty (Category A) and ₹10 lakh penalty per asset (Category B), as compared in the official FAQs (Q66). GST at 18% applies on our fee only.</p>
-            <a class="fd-btn fd-btn--orange fd-btn--block fd-shine" href="#fd-consult" data-fd-track="calc_cta">Get my exact figure free</a>
-          </div>
+        <div class="fd-plans">
+          <div class="fd-plan"><span class="fd-plan__range">Up to ₹20 lakh</span><p class="fd-plan__price">₹25,000</p><p class="fd-plan__gst">+ GST</p><a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="Up to ₹20 lakh">Choose</a></div>
+          <div class="fd-plan fd-plan--hot"><span class="fd-plan__badge">Recommended</span><span class="fd-plan__range">₹20 lakh – ₹1 crore</span><p class="fd-plan__price">₹35,000</p><p class="fd-plan__gst">+ GST</p><a class="fd-btn fd-btn--navy fd-btn--block" href="#fd-consult" data-fd-plan="₹20 lakh – ₹1 crore">Choose</a></div>
+          <div class="fd-plan"><span class="fd-plan__range">₹1 – 3 crore</span><p class="fd-plan__price">₹50,000</p><p class="fd-plan__gst">+ GST</p><a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="₹1 – 3 crore">Choose</a></div>
+          <div class="fd-plan"><span class="fd-plan__range">₹3 – 5 crore</span><p class="fd-plan__price">₹60,000</p><p class="fd-plan__gst">+ GST</p><a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="₹3 – 5 crore">Choose</a></div>
         </div>
+        <ul class="fd-includes">
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Category review</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Valuation</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Form 1 filing</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Payment and Form 3</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-check" /></svg>Form 4 certificate</li>
+        </ul>
+        <p class="fd-note">The scheme amount (₹1 lakh or 60%) is separate from our fee.</p>
       </div>
     </section>
 
-    <!-- ================= CATEGORIES ================= -->
-    <section class="fd-section fd-grey" id="fd-categories" aria-labelledby="fd-h-cat">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">Section 133 of the Finance Act, 2026</span>
-          <h2 id="fd-h-cat">Category A vs Category B, and why it beats the <span class="fd-hl">Black Money Act</span></h2>
-        </div>
-        <div class="fd-table fd-reveal" tabindex="0">
-          <table>
-            <caption>FAST-DS 2026 categories (Table in section 133)</caption>
-            <thead>
-              <tr><th scope="col">Category</th><th scope="col">What it covers</th><th scope="col">FAST-DS cost</th><th scope="col">Upper limit</th><th scope="col">Under Black Money Act</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">A (Sl. No. 1)</th><td>Undisclosed foreign asset or undisclosed foreign income never offered to tax</td><td class="fd-good">30% tax + 30% = 60%</td><td>₹1 crore, asset + income together</td><td class="fd-bad">30% tax + 90% penalty = 120%</td></tr>
-              <tr><th scope="row">B (Sl. No. 2)</th><td>Foreign asset bought from taxed income, or while non-resident, but not shown in Schedule FA (or ITR not filed)</td><td class="fd-good">Flat ₹1 lakh for all assets</td><td>₹5 crore, all assets together</td><td class="fd-bad">₹10 lakh penalty for each asset</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="fd-plans-note">Both categories can go in one Form 1. An asset bought partly from undisclosed income goes only in Category A. An asset declared in Category A need not be declared again in Category B.</p>
-      </div>
-    </section>
-
-    <!-- ================= ELIGIBILITY ================= -->
+    <!-- ===== 4. Eligibility ===== -->
     <section class="fd-section" id="fd-eligibility" aria-labelledby="fd-h-elig">
       <div class="fd-wrap">
         <div class="fd-head">
           <span class="fd-eyebrow">Eligibility</span>
-          <h2 id="fd-h-elig">Who can use FAST-DS 2026, <span class="fd-hl">and who cannot.</span></h2>
+          <h2 id="fd-h-elig">Who can use <span class="fd-hl">FAST-DS 2026?</span></h2>
+          <p>Anyone resident in India when the asset was bought or the income was earned.</p>
         </div>
-        <div class="fd-two">
-          <div class="fd-card fd-card--line-g fd-reveal">
-            <h3>Eligible</h3>
-            <ul class="fd-list fd-list--yes">
-              <li>Residents of India in the year the asset was bought or the income earned <small>(section 6, Income-tax Act, 1961)</small></li>
-              <li>NRIs and RNORs who were resident when the asset was bought or the income earned</li>
-              <li>Salaried employees with foreign RSUs, ESOPs or ESPP not in Schedule FA</li>
-              <li>Returning NRIs and former students with savings or accounts abroad</li>
-              <li>Individuals, HUFs, firms, LLPs, companies, AOPs and trusts</li>
-              <li>A legal heir, for a deceased person’s foreign assets</li>
-              <li>Each joint holder of a foreign account, for their own share</li>
-              <li>Even after a search or survey, if no Black Money Act assessment is complete</li>
-            </ul>
-          </div>
-          <div class="fd-card fd-card--line-o fd-reveal">
-            <h3>Not eligible</h3>
-            <ul class="fd-list fd-list--no">
-              <li>Proceeds of crime under PMLA proceedings <small>(section 140)</small></li>
-              <li>Any year where a Black Money Act assessment is already completed <small>(section 140)</small></li>
-              <li>Assets where Black Money Act penalty proceedings are concluded</li>
-              <li>Category A total above ₹1 crore</li>
-              <li>Category B total above ₹5 crore</li>
-              <li>Anyone filing after 31 December 2026</li>
-            </ul>
-            <p class="fd-help" style="margin-top:14px">Not sure? Small foreign bank accounts up to ₹20 lakh, funded from disclosed money, usually need no declaration (official FAQ Q67).</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= RSU / ESOP ================= -->
-    <section class="fd-section fd-grey" id="fd-rsu" aria-labelledby="fd-h-rsu">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">RSUs, ESOPs and ESPP</span>
-          <h2 id="fd-h-rsu">Where your shares and accounts <span class="fd-hl">usually fall.</span></h2>
-          <p>Most salaried employees with foreign stock fall in Category B, because the perquisite was already taxed through salary. Income that was never taxed falls in Category A.</p>
-        </div>
-        <div class="fd-table fd-reveal" tabindex="0">
+        <div class="fd-table" tabindex="0">
           <table>
-            <caption>Typical cases (final view after we review your documents)</caption>
-            <thead><tr><th scope="col">Your situation</th><th scope="col">Usually</th><th scope="col">Why</th></tr></thead>
+            <thead><tr><th scope="col">Category</th><th scope="col">Covers</th><th scope="col">Cost</th><th scope="col">Limit</th></tr></thead>
             <tbody>
-              <tr><th scope="row">RSU / ESOP / ESPP shares, perquisite taxed in Form 16, not in Schedule FA</th><td class="fd-good">Category B · ₹1 lakh</td><td>Bought from income already offered to tax</td></tr>
-              <tr><th scope="row">Dividends on those shares not shown in ITR</th><td>Category A · 60%</td><td>Foreign income never offered to tax</td></tr>
-              <tr><th scope="row">Shares sold, capital gains not shown in ITR</th><td>Category A · 60%</td><td>Foreign income never offered to tax</td></tr>
-              <tr><th scope="row">Savings or account from study or work abroad, not reported after returning</th><td class="fd-good">Category B · ₹1 lakh</td><td>Acquired while non-resident</td></tr>
-              <tr><th scope="row">US stocks bought under LRS from taxed money, missed in Schedule FA</th><td class="fd-good">Category B · ₹1 lakh</td><td>Bought from taxed income</td></tr>
-              <tr><th scope="row">Foreign asset gifted or inherited from disclosed sources</th><td class="fd-good">Category B · ₹1 lakh</td><td>Donor’s cost becomes your cost</td></tr>
-              <tr><th scope="row">Asset bought partly from undisclosed income</th><td>Category A only</td><td>Undisclosed income is embedded in it</td></tr>
-              <tr><th scope="row">Only FY 2025-26 is missing</th><td>Revised ITR may be enough</td><td>Revise the FY 2025-26 return by 31 March 2027</td></tr>
+              <tr><th scope="row">A</th><td>Undisclosed foreign assets or income</td><td><strong>60%</strong></td><td>₹1 crore</td></tr>
+              <tr><th scope="row">B</th><td>Assets from taxed income, not in Schedule FA</td><td><strong>₹1 lakh flat</strong></td><td>₹5 crore</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="fd-plans-note">Fractional RSU shares are valued at the exact quantity (e.g. 0.45 share) × the average of the day’s high and low on 31 March 2026, converted at the RBI reference rate.</p>
+        <div class="fd-cols" style="margin-top:56px">
+          <div>
+            <h3>Eligible</h3>
+            <ul class="fd-checks">
+              <li>Salaried employees with RSUs, ESOPs or ESPP</li>
+              <li>Returning NRIs and former students</li>
+              <li>NRIs who were resident at the time</li>
+              <li>Individuals, HUFs, firms, LLPs, companies, trusts</li>
+              <li>Legal heirs of a deceased person</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Not eligible</h3>
+            <ul class="fd-crosses">
+              <li>Proceeds of crime under PMLA</li>
+              <li>Years with a completed Black Money Act assessment</li>
+              <li>Category A above ₹1 crore</li>
+              <li>Category B above ₹5 crore</li>
+              <li>Filing after 31 December 2026</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ================= DEADLINES ================= -->
-    <section class="fd-section" id="fd-deadlines" aria-labelledby="fd-h-dead">
+    <!-- ===== 5. Cost calculator ===== -->
+    <section class="fd-section" id="fd-cost" aria-labelledby="fd-h-cost">
       <div class="fd-wrap">
+        <div class="fd-head">
+          <span class="fd-eyebrow">Calculator</span>
+          <h2 id="fd-h-cost">What will FAST-DS <span class="fd-hl">cost?</span></h2>
+          <p>Values as on 31 March 2026, in ₹ lakh.</p>
+        </div>
+        <div class="fd-calc">
+          <div class="fd-card">
+            <div class="fd-field">
+              <label for="fd-c-b">Assets from taxed income (Category B)</label>
+              <div class="fd-unit"><input id="fd-c-b" type="number" min="0" step="0.5" value="40" inputmode="decimal" /><em>₹ lakh</em></div>
+            </div>
+            <div class="fd-field">
+              <label for="fd-c-a">Undisclosed assets or income (Category A)</label>
+              <div class="fd-unit"><input id="fd-c-a" type="number" min="0" step="0.5" value="0" inputmode="decimal" /><em>₹ lakh</em></div>
+            </div>
+            <div class="fd-field">
+              <label for="fd-c-n">Number of assets</label>
+              <input id="fd-c-n" type="number" min="0" max="50" step="1" value="1" inputmode="numeric" />
+            </div>
+          </div>
+          <div class="fd-out" aria-live="polite">
+            <p class="fd-verdict" id="fd-c-verdict"></p>
+            <dl id="fd-c-out"></dl>
+            <p class="fd-small">Black Money Act: 120% (A) or ₹10 lakh per asset (B), per official FAQ Q66.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. RSUs ===== -->
+    <section class="fd-section" id="fd-rsu" aria-labelledby="fd-h-rsu">
+      <div class="fd-wrap">
+        <div class="fd-head">
+          <span class="fd-eyebrow">RSUs, ESOPs and ESPP</span>
+          <h2 id="fd-h-rsu">Where your shares <span class="fd-hl">usually fall.</span></h2>
+        </div>
+        <div class="fd-table" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Situation</th><th scope="col">Usually</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">RSUs taxed in Form 16, not in Schedule FA</th><td><strong>Category B · ₹1 lakh</strong></td></tr>
+              <tr><th scope="row">Dividends or sale gains not in ITR</th><td>Category A · 60%</td></tr>
+              <tr><th scope="row">Savings from study or work abroad</th><td><strong>Category B · ₹1 lakh</strong></td></tr>
+              <tr><th scope="row">US stocks bought from taxed money</th><td><strong>Category B · ₹1 lakh</strong></td></tr>
+              <tr><th scope="row">Only FY 2025-26 missing</th><td>Revised ITR by 31 March 2027</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fd-note" style="text-align:left;margin-left:0">Shares are valued at the average of the high and low on 31 March 2026, at ₹94.6543 per USD.</p>
+      </div>
+    </section>
+
+    <!-- ===== 7. Deadlines ===== -->
+    <section class="fd-section" id="fd-deadlines" aria-labelledby="fd-h-dead">
+      <div class="fd-wrap fd-read">
         <div class="fd-head">
           <span class="fd-eyebrow">Deadlines</span>
-          <h2 id="fd-h-dead">FAST-DS 2026 dates <span class="fd-hl">you cannot miss.</span></h2>
+          <h2 id="fd-h-dead">Key dates.</h2>
         </div>
-        <ol class="fd-timeline">
-          <li class="fd-reveal"><time>31 March 2026</time><h3>Valuation date</h3><p>Assets valued and converted to rupees as on this date.</p></li>
-          <li class="fd-reveal"><time>14 August 2026</time><h3>Rules notified</h3><p>FAST-DS Rules, 2026 (Notification 114/2026, G.S.R. 732(E)).</p></li>
-          <li class="fd-reveal"><time>16 August 2026</time><h3>Scheme opens</h3><p>Form 1 can be filed from this date.</p></li>
-          <li class="fd-reveal fd-now"><time>31 December 2026</time><h3>Last date for Form 1</h3><p>No declaration can be filed after this date.</p></li>
-          <li class="fd-reveal"><time>Within 1 month</time><h3>Form 2 order</h3><p>Amount payable, within one month from the end of the month you filed.</p></li>
-          <li class="fd-reveal"><time>Within 2 months</time><h3>Pay the amount</h3><p>From the end of the month you receive Form 2. Payment can be in parts.</p></li>
-          <li class="fd-reveal"><time>2 more months</time><h3>Late payment</h3><p>Allowed with 1% interest per month; after that the benefit is lost.</p></li>
-          <li class="fd-reveal"><time>Within 1 month</time><h3>Form 4 certificate</h3><p>After your Form 3 payment intimation; this grants immunity.</p></li>
-        </ol>
-        <p class="fd-plans-note">Example: file Form 1 on 20 December 2026 → Form 2 by 31 January 2027 → pay by 31 March 2027, or by 31 May 2027 with interest.</p>
-      </div>
-    </section>
-
-    <!-- ================= HOW TO FILE ================= -->
-    <section class="fd-section fd-grey" id="fd-how" aria-labelledby="fd-h-how">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">How to file</span>
-          <h2 id="fd-h-how">How FAST-DS works, <span class="fd-hl">step by step.</span></h2>
-        </div>
-        <ol class="fd-steps">
-          <li class="fd-reveal"><h3>List every foreign asset and income</h3><p>RSUs, ESOPs, ESPP, bank accounts, property, funds, pensions, and income not shown in your ITR.</p></li>
-          <li class="fd-reveal"><h3>Choose the category</h3><p>Category A for untaxed money, Category B for assets from taxed income or non-resident years.</p></li>
-          <li class="fd-reveal"><h3>Value as on 31 March 2026</h3><p>Under Rule 3, converted at the RBI reference rate (₹94.6543 per USD).</p></li>
-          <li class="fd-reveal"><h3>File Form 1 online</h3><p>One consolidated Form 1 with proofs and valuation reports, e-verified.</p><span class="fd-form-tag">Form 1 · Rule 5</span></li>
-          <li class="fd-reveal"><h3>Receive the order and pay</h3><p>Pay the amount in Form 2 within two months, then file the intimation.</p><span class="fd-form-tag">Form 2 · Form 3</span></li>
-          <li class="fd-reveal"><h3>Get your certificate</h3><p>The order certifying payment gives immunity for what you declared.</p><span class="fd-form-tag">Form 4 · Rule 8</span></li>
+        <ol class="fd-dates">
+          <li><time>31 March 2026</time><div><strong>Valuation date</strong><span>Value and exchange rate as on this date</span></div></li>
+          <li><time>16 August 2026</time><div><strong>Scheme opens</strong><span>Rules notified on 14 August 2026</span></div></li>
+          <li class="is-key"><time>31 December 2026</time><div><strong>Last date for Form 1</strong><span>No declaration after this</span></div></li>
+          <li><time>Within 1 month</time><div><strong>Form 2 order</strong><span>The amount you owe</span></div></li>
+          <li><time>Within 2 months</time><div><strong>Pay</strong><span>Or 2 more months at 1% a month</span></div></li>
+          <li><time>Within 1 month</time><div><strong>Form 4 certificate</strong><span>Your immunity</span></div></li>
         </ol>
       </div>
     </section>
 
-    <!-- ================= VALUATION ================= -->
-    <section class="fd-section" id="fd-valuation" aria-labelledby="fd-h-val">
-      <div class="fd-wrap">
+    <!-- ===== 8. Documents ===== -->
+    <section class="fd-section" id="fd-documents" aria-labelledby="fd-h-docs">
+      <div class="fd-wrap fd-read">
         <div class="fd-head">
-          <span class="fd-eyebrow">Rule 3 · Fair market value</span>
-          <h2 id="fd-h-val">How each asset is <span class="fd-hl">valued.</span></h2>
+          <span class="fd-eyebrow">Documents</span>
+          <h2 id="fd-h-docs">What to download.</h2>
         </div>
-        <ul class="fd-qa">
-          <li><strong>Listed shares, RSUs, ESPP</strong><span>Higher of cost and the average of the day’s high and low on 31 March 2026.</span></li>
-          <li><strong>Foreign bank account</strong><span>Sum of all deposits since opening, excluding re-deposits of withdrawals.</span></li>
-          <li><strong>Property, jewellery, art</strong><span>Higher of cost and a recognised valuer’s report; else indexed cost.</span></li>
-          <li><strong>Unquoted equity (ESOPs of private companies)</strong><span>Higher of cost and the Rule 3 formula value; else indexed cost.</span></li>
-          <li><strong>Firm, LLP or AOP interest</strong><span>Your share of net assets by capital, then by agreement or profit ratio.</span></li>
-          <li><strong>Any other asset</strong><span>Higher of cost and open-market price; else indexed cost.</span></li>
-          <li><strong>Currency conversion</strong><span>RBI reference rate on the valuation date: ₹94.6543 per USD.</span></li>
-          <li><strong>Indexation</strong><span>Cost Inflation Index 380 for FY 2025-26 (base 100 in FY 2001-02).</span></li>
-          <li><strong>20% safe harbour</strong><span>If the officer’s value differs from yours by up to 20%, your declaration stays valid (not for bank accounts).</span></li>
-          <li><strong>Gift or inheritance</strong><span>The donor’s cost of acquisition is used.</span></li>
+        <div class="fd-tabs" role="tablist" aria-label="Brokers">
+          <button type="button" role="tab" id="fd-t1" aria-controls="fd-p1" aria-selected="true">Schwab</button>
+          <button type="button" role="tab" id="fd-t2" aria-controls="fd-p2" aria-selected="false" tabindex="-1">E*TRADE</button>
+          <button type="button" role="tab" id="fd-t3" aria-controls="fd-p3" aria-selected="false" tabindex="-1">Fidelity</button>
+          <button type="button" role="tab" id="fd-t4" aria-controls="fd-p4" aria-selected="false" tabindex="-1">Morgan Stanley</button>
+          <button type="button" role="tab" id="fd-t5" aria-controls="fd-p5" aria-selected="false" tabindex="-1">Computershare</button>
+          <button type="button" role="tab" id="fd-t6" aria-controls="fd-p6" aria-selected="false" tabindex="-1">Bank account</button>
+        </div>
+        <div class="fd-panel" role="tabpanel" id="fd-p1" aria-labelledby="fd-t1"><ol><li>Equity award transaction history</li><li>RSU release confirmations</li><li>Statements for March 2026 and each December</li><li>Form 1042-S (dividend tax)</li></ol></div>
+        <div class="fd-panel" role="tabpanel" id="fd-p2" aria-labelledby="fd-t2" hidden><ol><li>Gains &amp; Losses report</li><li>Benefit History (RSU, ESPP)</li><li>Statements for March 2026 and each December</li><li>Form 1042-S (dividend tax)</li></ol></div>
+        <div class="fd-panel" role="tabpanel" id="fd-p3" aria-labelledby="fd-t3" hidden><ol><li>Stock plan transaction history</li><li>Vesting confirmations</li><li>Statements for March 2026 and each December</li><li>Form 1042-S (dividend tax)</li></ol></div>
+        <div class="fd-panel" role="tabpanel" id="fd-p4" aria-labelledby="fd-t4" hidden><ol><li>Activity history</li><li>Vesting and release statements</li><li>Holdings as on 31 March 2026</li><li>Tax statements for dividends</li></ol></div>
+        <div class="fd-panel" role="tabpanel" id="fd-p5" aria-labelledby="fd-t5" hidden><ol><li>Holding statement as on 31 March 2026</li><li>Transaction history</li><li>Award and ESPP statements</li><li>Dividend confirmations</li></ol></div>
+        <div class="fd-panel" role="tabpanel" id="fd-p6" aria-labelledby="fd-t6" hidden><ol><li>Statements from account opening</li><li>Passport entry and exit pages</li><li>Foreign payslips, if any</li><li>Joint holder details</li></ol></div>
+        <p class="fd-also">Also send: Form 16 for each vesting year and your ITRs.</p>
+
+        <div class="fd-mailrow" id="fd-email">
+          <div><strong>Prefer email?</strong><span>Opens your email with a ready message to info@bharatefiling.com.</span></div>
+          <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="mailto:info@bharatefiling.com" data-fd-track="email_docs"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email documents</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. Law and official documents ===== -->
+    <section class="fd-section" id="fd-law" aria-labelledby="fd-h-law">
+      <div class="fd-wrap fd-read">
+        <div class="fd-head">
+          <span class="fd-eyebrow">The law</span>
+          <h2 id="fd-h-law">Provisions at a glance.</h2>
+        </div>
+        <div class="fd-table" tabindex="0">
+          <table>
+            <tbody>
+              <tr><th scope="row">Finance Act, 2026</th><td>Chapter IV, sections 130–144: the scheme</td></tr>
+              <tr><th scope="row">FAST-DS Rules, 2026</th><td>Notification 114/2026: valuation, Forms 1–4</td></tr>
+              <tr><th scope="row">Black Money Act, 2015</th><td>Sections 42, 43 (₹10 lakh penalty), 49, 50 (prosecution)</td></tr>
+              <tr><th scope="row">Income-tax Act</th><td>Section 6 (residence), Schedule FA in your ITR</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="fd-docs" style="margin-top:48px">
+          <li><a href="{{DOC_BASE}}FAST-DS-Rules-2026-Notification-114-2026.pdf" download data-fd-track="download_rules">FAST-DS Rules, 2026<small>Notification 114/2026 · PDF</small><em>Download</em></a></li>
+          <li><a href="{{DOC_BASE}}FAST-DS-2026-FAQs.pdf" download data-fd-track="download_faqs">Official FAQs<small>Questions 1–50 · PDF</small><em>Download</em></a></li>
+          <li><a href="{{DOC_BASE}}FAST-DS-2026-Supplementary-FAQs.pdf" download data-fd-track="download_supp_faqs">Supplementary FAQs<small>Questions 51–93 · PDF</small><em>Download</em></a></li>
         </ul>
       </div>
     </section>
 
-    <!-- ================= DOCUMENTS BY BROKER ================= -->
-    <section class="fd-section fd-grey" id="fd-documents" aria-labelledby="fd-h-docs">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">Documents checklist</span>
-          <h2 id="fd-h-docs">Documents you need, <span class="fd-hl">broker by broker.</span></h2>
-          <p>Download these from your stock plan account. We work out the value as on 31 March 2026 from them.</p>
-        </div>
-        <div class="fd-tabs" role="tablist" aria-label="Brokers">
-          <button type="button" role="tab" id="fd-t-schwab" aria-controls="fd-p-schwab" aria-selected="true">Charles Schwab</button>
-          <button type="button" role="tab" id="fd-t-etrade" aria-controls="fd-p-etrade" aria-selected="false" tabindex="-1">E*TRADE</button>
-          <button type="button" role="tab" id="fd-t-ms" aria-controls="fd-p-ms" aria-selected="false" tabindex="-1">Morgan Stanley at Work</button>
-          <button type="button" role="tab" id="fd-t-fidelity" aria-controls="fd-p-fidelity" aria-selected="false" tabindex="-1">Fidelity</button>
-          <button type="button" role="tab" id="fd-t-cshare" aria-controls="fd-p-cshare" aria-selected="false" tabindex="-1">Computershare</button>
-          <button type="button" role="tab" id="fd-t-ibkr" aria-controls="fd-p-ibkr" aria-selected="false" tabindex="-1">Interactive Brokers</button>
-          <button type="button" role="tab" id="fd-t-lrs" aria-controls="fd-p-lrs" aria-selected="false" tabindex="-1">Vested / INDmoney</button>
-          <button type="button" role="tab" id="fd-t-bank" aria-controls="fd-p-bank" aria-selected="false" tabindex="-1">Bank account / studied abroad</button>
-        </div>
-
-        <div class="fd-panel" role="tabpanel" id="fd-p-schwab" aria-labelledby="fd-t-schwab">
-          <div><h3>Charles Schwab (Schwab Equity Awards)</h3><p class="fd-sub">For RSUs, ESPP and options held in a Schwab equity award account.</p>
-            <ol class="fd-doclist">
-              <li><strong>Equity award transaction history</strong> (export from the start of your grants): vests, releases, sales, dividends</li>
-              <li><strong>RSU release / vest confirmations</strong> showing shares released and shares withheld for tax</li>
-              <li><strong>Brokerage account statements</strong> for March 2026 and every December you held shares</li>
-              <li><strong>Trade confirmations</strong> for any shares sold</li>
-              <li><strong>Form 1042-S</strong> for each year, showing US tax withheld on dividends</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form 16 for each year of vesting</li><li>ITRs filed for those years</li><li>Grant / award agreements</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-etrade" aria-labelledby="fd-t-etrade" hidden>
-          <div><h3>E*TRADE from Morgan Stanley</h3><p class="fd-sub">For RSUs, ESPP and options in an E*TRADE stock plan account.</p>
-            <ol class="fd-doclist">
-              <li><strong>Stock Plan → My Account → Gains &amp; Losses</strong> download (all years)</li>
-              <li><strong>Benefit History</strong> export for RSUs, ESPP purchases and options</li>
-              <li><strong>Release confirmations</strong> (RSU) and <strong>purchase confirmations</strong> (ESPP)</li>
-              <li><strong>Monthly account statements</strong> for March 2026 and each December</li>
-              <li><strong>Form 1042-S</strong> for dividend tax withheld</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form 16 for each year of vesting</li><li>ITRs filed for those years</li><li>ESPP offering / purchase details</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-ms" aria-labelledby="fd-t-ms" hidden>
-          <div><h3>Morgan Stanley at Work (Shareworks)</h3><p class="fd-sub">For stock plans administered on Shareworks, including private companies.</p>
-            <ol class="fd-doclist">
-              <li><strong>Transaction / activity history</strong> covering every grant, vest and sale</li>
-              <li><strong>Vesting and release statements</strong> with shares withheld for tax</li>
-              <li><strong>Holdings or portfolio statement</strong> as on 31 March 2026</li>
-              <li><strong>Sale confirmations</strong> and proceeds statements</li>
-              <li><strong>Form 1042-S</strong> or tax statements for dividends</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form 16 for each year of vesting</li><li>ITRs filed for those years</li><li>Grant agreements and plan rules</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-fidelity" aria-labelledby="fd-t-fidelity" hidden>
-          <div><h3>Fidelity (NetBenefits / Stock Plan Services)</h3><p class="fd-sub">For RSUs and ESPP in a Fidelity stock plan account.</p>
-            <ol class="fd-doclist">
-              <li><strong>Stock plan activity / transaction history</strong> for all years</li>
-              <li><strong>Vesting (release) confirmations</strong> for each RSU vest</li>
-              <li><strong>Account statements</strong> for March 2026 and each December</li>
-              <li><strong>Trade confirmations</strong> for shares sold</li>
-              <li><strong>Year-end tax documents</strong> (Form 1042-S for dividend tax withheld)</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form 16 for each year of vesting</li><li>ITRs filed for those years</li><li>Grant agreements</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-cshare" aria-labelledby="fd-t-cshare" hidden>
-          <div><h3>Computershare</h3><p class="fd-sub">For employee share plans and shares held directly.</p>
-            <ol class="fd-doclist">
-              <li><strong>Holding / account statement</strong> as on 31 March 2026</li>
-              <li><strong>Transaction history</strong> for awards, purchases and sales</li>
-              <li><strong>Vesting or award statements</strong> and ESPP purchase statements</li>
-              <li><strong>Dividend confirmations</strong> and any reinvestment details</li>
-              <li><strong>Tax statements</strong> showing tax withheld abroad</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form 16 for each year of vesting</li><li>ITRs filed for those years</li><li>Plan documents</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-ibkr" aria-labelledby="fd-t-ibkr" hidden>
-          <div><h3>Interactive Brokers</h3><p class="fd-sub">For self-directed US stocks, ETFs and funds.</p>
-            <ol class="fd-doclist">
-              <li><strong>Activity statements</strong> (annual) for every year since opening</li>
-              <li><strong>Open positions</strong> as on 31 March 2026</li>
-              <li><strong>Deposits and withdrawals report</strong> with LRS remittance proofs</li>
-              <li><strong>Dividend and interest reports</strong> with tax withheld</li>
-              <li><strong>Realised gains report</strong> for sales</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Form A2 / LRS remittance proof from your bank</li><li>ITRs filed for those years</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-lrs" aria-labelledby="fd-t-lrs" hidden>
-          <div><h3>Vested, INDmoney and similar US-stock apps</h3><p class="fd-sub">US stocks bought from India under LRS.</p>
-            <ol class="fd-doclist">
-              <li><strong>Account / portfolio statement</strong> as on 31 March 2026</li>
-              <li><strong>Transaction statements</strong> for every buy and sell</li>
-              <li><strong>Year-end tax statement</strong> with dividends and tax withheld</li>
-              <li><strong>Remittance (LRS) records</strong> for money sent abroad</li>
-              <li><strong>Realised gains statement</strong> for sales</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>Bank Form A2 / LRS proofs</li><li>ITRs filed for those years</li></ul></div>
-        </div>
-        <div class="fd-panel" role="tabpanel" id="fd-p-bank" aria-labelledby="fd-t-bank" hidden>
-          <div><h3>Foreign bank account / studied or worked abroad</h3><p class="fd-sub">Value is the sum of all deposits since opening (Rule 3).</p>
-            <ol class="fd-doclist">
-              <li><strong>Bank statements from account opening</strong> to 31 March 2026</li>
-              <li><strong>Account opening date</strong> and account details</li>
-              <li><strong>Passport pages</strong> with entry and exit stamps (for residency years)</li>
-              <li><strong>Foreign payslips or offer letters</strong> showing income earned abroad</li>
-              <li><strong>Joint holder details</strong> and each holder’s share, if joint</li>
-            </ol></div>
-          <div class="fd-side"><h4>Also send</h4><ul><li>ITRs filed after you returned</li><li>Visa / study documents</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EMAIL DOCUMENTS ================= -->
-    <section class="fd-section" id="fd-email" aria-labelledby="fd-h-email">
-      <div class="fd-wrap">
-        <div class="fd-email fd-reveal">
-          <div>
-            <span class="fd-eyebrow">Prefer email?</span>
-            <h2 id="fd-h-email">Email your documents for a <span class="fd-hl">free eligibility check.</span></h2>
-            <p style="margin-top:14px;color:var(--ink-3);font-size:18px">One click opens your email app with our address and a ready message. Just attach your statements and Form 16, then send.</p>
-            <div class="fd-btns" style="margin-top:26px">
-              <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="mailto:info@bharatefiling.com" data-fd-track="email_docs"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email my documents</a>
-              <a class="fd-btn fd-btn--line" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20to%20share%20my%20FAST-DS%20documents." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true" style="color:#25d366"><use href="#fd-i-wa" /></svg>Send on WhatsApp</a>
-            </div>
-          </div>
-          <figure class="fd-mailcard"><figcaption class="fd-sr">Email preview</figcaption>
-            <div><b>To</b>info@bharatefiling.com</div>
-            <div><b>Subject</b>FAST-DS 2026 – free eligibility check</div>
-            <p>Hello Bharat e-Filing team,
-
-I would like a free FAST-DS 2026 eligibility check. My details:
-• Name, mobile, city
-• Company and broker
-• Holdings: RSUs / ESOPs / ESPP / bank account
-• Residential status and ITRs filed
-
-Attached: broker statements, Form 16 and ITRs.</p>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PRICING ================= -->
-    <section class="fd-section fd-grey" id="fd-pricing" aria-labelledby="fd-h-price">
-      <div class="fd-wrap">
-        <div class="fd-head fd-head--c">
-          <span class="fd-eyebrow">Pricing</span>
-          <h2 id="fd-h-price">Clear, fixed pricing <span class="fd-hl">by asset value.</span></h2>
-          <p>Our professional fee for end-to-end FAST-DS filing, based on the total value of your foreign assets. GST extra.</p>
-        </div>
-        <div class="fd-plans">
-          <div class="fd-plan fd-reveal">
-            <span class="fd-plan__range">Assets up to ₹20 lakh</span>
-            <h3>Essential</h3>
-            <p class="fd-plan__price">₹25,000</p>
-            <p class="fd-plan__gst">+ 18% GST</p>
-            <ul><li>Eligibility and category review</li><li>Valuation as on 31 March 2026</li><li>Form 1 filed and e-verified</li><li>Form 2, payment and Form 3 support</li><li>Form 4 certificate tracked</li></ul>
-            <a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="Up to ₹20 lakh">Choose Essential</a>
-          </div>
-          <div class="fd-plan fd-plan--hot fd-reveal">
-            <span class="fd-plan__badge">Most chosen</span>
-            <span class="fd-plan__range">₹20 lakh to ₹1 crore</span>
-            <h3>Standard</h3>
-            <p class="fd-plan__price">₹35,000</p>
-            <p class="fd-plan__gst">+ 18% GST</p>
-            <ul><li>Everything in Essential</li><li>RSU / ESOP / ESPP vest-wise valuation</li><li>Category A and B in one Form 1</li><li>Dividend and gains review</li><li>Priority CA support</li></ul>
-            <a class="fd-btn fd-btn--orange fd-btn--block fd-shine" href="#fd-consult" data-fd-plan="₹20 lakh to ₹1 crore">Choose Standard</a>
-          </div>
-          <div class="fd-plan fd-reveal">
-            <span class="fd-plan__range">₹1 crore to ₹3 crore</span>
-            <h3>Advanced</h3>
-            <p class="fd-plan__price">₹50,000</p>
-            <p class="fd-plan__gst">+ 18% GST</p>
-            <ul><li>Everything in Standard</li><li>Multiple brokers and accounts</li><li>Property and joint holdings</li><li>Valuer coordination</li><li>Dedicated senior CA</li></ul>
-            <a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="₹1 crore to ₹3 crore">Choose Advanced</a>
-          </div>
-          <div class="fd-plan fd-reveal">
-            <span class="fd-plan__range">₹3 crore to ₹5 crore</span>
-            <h3>Premium</h3>
-            <p class="fd-plan__price">₹60,000</p>
-            <p class="fd-plan__gst">+ 18% GST</p>
-            <ul><li>Everything in Advanced</li><li>Complex and multi-country assets</li><li>Pending-assessment coordination</li><li>Partner-level review</li><li>Post-filing Schedule FA setup</li></ul>
-            <a class="fd-btn fd-btn--line fd-btn--block" href="#fd-consult" data-fd-plan="₹3 crore to ₹5 crore">Choose Premium</a>
-          </div>
-        </div>
-        <p class="fd-plans-note">Our fee is separate from the amount payable under FAST-DS (60% in Category A, or ₹1 lakh in Category B), which you pay directly to the government.</p>
-      </div>
-    </section>
-
-    <!-- ================= LAW ================= -->
-    <section class="fd-section" id="fd-law" aria-labelledby="fd-h-law">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">The law</span>
-          <h2 id="fd-h-law">Black Money Act, Finance Act and income tax: <span class="fd-hl">the provisions.</span></h2>
-        </div>
-        <div class="fd-law">
-          <div class="fd-card fd-card--line-o fd-reveal">
-            <h3>Finance Act, 2026 · Chapter IV</h3>
-            <dl>
-              <div><dt>Ss. 130–144</dt><dd>The Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026</dd></div>
-              <div><dt>Section 131</dt><dd>Definitions: eligible assessee, undisclosed asset located outside India, fair market value</dd></div>
-              <div><dt>Section 132</dt><dd>Declaration of foreign assets or income</dd></div>
-              <div><dt>Section 133</dt><dd>Amount payable: Category A (60%) and Category B (₹1 lakh)</dd></div>
-              <div><dt>Section 135</dt><dd>Order in Form 2, payment, 1% monthly interest, certificate in Form 4</dd></div>
-              <div><dt>Section 140</dt><dd>Exclusions: PMLA proceeds of crime; completed Black Money Act assessments</dd></div>
-              <div><dt>Section 141</dt><dd>Pending assessments: the officer must take the declaration into account</dd></div>
-            </dl>
-          </div>
-          <div class="fd-card fd-card--line-g fd-reveal">
-            <h3>FAST-DS Rules, 2026</h3>
-            <dl>
-              <div><dt>Notification</dt><dd>No. 114/2026, G.S.R. 732(E), 14 August 2026, in force 16 August 2026</dd></div>
-              <div><dt>Rule 2</dt><dd>Valuation date 31 March 2026; last date 31 December 2026</dd></div>
-              <div><dt>Rule 3</dt><dd>Fair market value of each asset type and currency conversion</dd></div>
-              <div><dt>Rule 4</dt><dd>Amount payable by the declarant</dd></div>
-              <div><dt>Rule 5</dt><dd>Form 1 declaration; ₹1 crore and ₹5 crore ceilings; 20% tolerance</dd></div>
-              <div><dt>Rules 6–8</dt><dd>Form 2 order, Form 3 payment intimation, Form 4 certificate</dd></div>
-            </dl>
-          </div>
-          <div class="fd-card fd-reveal">
-            <h3>Black Money Act, 2015</h3>
-            <dl>
-              <div><dt>Section 4</dt><dd>Undisclosed foreign income and assets are taxed under the Act</dd></div>
-              <div><dt>Ss. 42 &amp; 43</dt><dd>₹10 lakh penalty for not disclosing foreign assets in the return</dd></div>
-              <div><dt>Proviso</dt><dd>No ₹10 lakh penalty for small foreign accounts up to ₹20 lakh</dd></div>
-              <div><dt>Ss. 49 &amp; 50</dt><dd>Prosecution for failing to file or to disclose foreign assets</dd></div>
-              <div><dt>Chapter VI</dt><dd>The 2015 one-time compliance window; earlier declarations reduce the bank account value</dd></div>
-              <div><dt>Immunity</dt><dd>A valid FAST-DS declaration gives immunity from tax, penalty and prosecution under this Act</dd></div>
-            </dl>
-          </div>
-          <div class="fd-card fd-reveal">
-            <h3>Income-tax Act</h3>
-            <dl>
-              <div><dt>Section 6</dt><dd>Residential status, including RNOR (section 6(6)), Income-tax Act, 1961</dd></div>
-              <div><dt>Section 139</dt><dd>Return of income; Schedule FA reports foreign assets every year</dd></div>
-              <div><dt>Section 147</dt><dd>Income escaping assessment, a ground for declaration</dd></div>
-              <div><dt>Section 48</dt><dd>Indexed cost of acquisition, used in valuation</dd></div>
-              <div><dt>Section 138</dt><dd>Confidentiality of taxpayer information</dd></div>
-              <div><dt>2025 Act</dt><dd>The Income-tax Act, 2025 applies from 1 April 2026; keep reporting foreign assets every year</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= DOWNLOADS ================= -->
-    <section class="fd-section fd-grey" id="fd-downloads" aria-labelledby="fd-h-dl">
-      <div class="fd-wrap">
-        <div class="fd-head">
-          <span class="fd-eyebrow">Official documents</span>
-          <h2 id="fd-h-dl">Download the official <span class="fd-hl">FAST-DS documents.</span></h2>
-        </div>
-        <div class="fd-downloads">
-          <a class="fd-dl fd-reveal" href="{{DOC_BASE}}FAST-DS-Rules-2026-Notification-114-2026.pdf" download data-fd-track="download_rules"><span class="fd-dl__icon">PDF</span><h3>FAST-DS Rules, 2026</h3><p>Notification No. 114/2026 (G.S.R. 732(E)) with Forms 1 to 4 · 24 pages · 554 KB</p><span class="fd-dl__go">Download PDF ↓</span></a>
-          <a class="fd-dl fd-reveal" href="{{DOC_BASE}}FAST-DS-2026-FAQs.pdf" download data-fd-track="download_faqs"><span class="fd-dl__icon">PDF</span><h3>FAST-DS FAQs (Q1–Q50)</h3><p>Eligibility, amount payable, valuation, filing and immunity · 8 pages · 2.7 MB</p><span class="fd-dl__go">Download PDF ↓</span></a>
-          <a class="fd-dl fd-reveal" href="{{DOC_BASE}}FAST-DS-2026-Supplementary-FAQs.pdf" download data-fd-track="download_supp_faqs"><span class="fd-dl__icon">PDF</span><h3>Supplementary FAQs (Q51–Q93)</h3><p>Joint accounts, RNOR, ESOPs, fractional shares, 20% tolerance · 11 pages · 1 MB</p><span class="fd-dl__go">Download PDF ↓</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= FAQS ================= -->
+    <!-- ===== 10. FAQs ===== -->
     <section class="fd-section" id="fd-faqs" aria-labelledby="fd-h-faq">
       <div class="fd-wrap">
         <div class="fd-head fd-head--c">
           <span class="fd-eyebrow">FAQs</span>
-          <h2 id="fd-h-faq">FAST-DS 2026 <span class="fd-hl">questions, answered.</span></h2>
+          <h2 id="fd-h-faq">FAST-DS 2026 FAQs.</h2>
         </div>
         <div class="fd-faq">
 <!--FAQ-ITEMS-->
@@ -756,73 +377,66 @@ Attached: broker statements, Form 16 and ITRs.</p>
       </div>
     </section>
 
-    <!-- ================= FINAL CTA ================= -->
+    <!-- ===== Closing CTA ===== -->
     <section class="fd-section" aria-labelledby="fd-h-cta" style="border-top:0;padding-top:0">
       <div class="fd-wrap">
         <div class="fd-cta">
-          <h2 id="fd-h-cta">Declare before <span>31 December 2026.</span></h2>
-          <p>Get a free eligibility check from a CA today: category, cost and the documents you need.</p>
+          <h2 id="fd-h-cta">Declare before <span>31 December.</span></h2>
+          <p>Free eligibility check with a CA.</p>
           <div class="fd-btns">
-            <a class="fd-btn fd-btn--orange fd-shine" href="#fd-consult" data-fd-track="final_cta">Check my eligibility free</a>
-            <a class="fd-btn fd-btn--wa" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#fd-i-wa" /></svg>WhatsApp +91 93514 66977</a>
+            <a class="fd-btn fd-btn--cta fd-shine" href="#fd-consult" data-fd-track="final_cta">Free eligibility check</a>
+            <a class="fd-btn fd-btn--light" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-wa" /></svg>WhatsApp</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ================= FOOTER ================= -->
+  <!-- ===== Footer ===== -->
   <footer class="fd-footer">
     <div class="fd-wrap">
       <div class="fd-footer__top">
         <div class="fd-footer__brand">
-          <img src="{{LOGO}}" width="132" height="41" alt="Bharat e-Filing" loading="lazy" />
-          <p>CA-assisted income tax, GST, business registration and compliance for India’s individuals, startups and MSMEs.</p>
-          <p style="margin-top:12px"><a href="https://wa.me/919351466977" target="_blank" rel="noopener">WhatsApp +91 93514 66977</a><br /><a href="mailto:info@bharatefiling.com">info@bharatefiling.com</a></p>
+          <img src="{{LOGO}}" width="128" height="40" alt="Bharat e-Filing" loading="lazy" />
+          <p>CA-assisted tax and compliance for India.</p>
+          <p style="margin-top:10px"><a href="https://wa.me/919351466977" target="_blank" rel="noopener">+91 93514 66977</a> · <a href="mailto:info@bharatefiling.com">info@bharatefiling.com</a></p>
         </div>
-        <nav aria-label="Income tax"><h4>Income Tax</h4><ul>
-          <li><a href="https://www.bharatefiling.com/income-tax/">Income Tax Services</a></li>
-          <li><a href="https://www.bharatefiling.com/product/itr-for-sole-proprietorship/">ITR for Proprietors</a></li>
-          <li><a href="https://www.bharatefiling.com/tds-return-filing/">TDS Return Filing</a></li>
+        <nav aria-labelledby="fd-f1"><h3 id="fd-f1">Income Tax</h3><ul>
+          <li><a href="https://www.bharatefiling.com/income-tax/">Income Tax</a></li>
+          <li><a href="https://www.bharatefiling.com/tds-return-filing/">TDS Return</a></li>
+          <li><a href="https://www.bharatefiling.com/income-tax-notice/">Tax Notice</a></li>
           <li><a href="https://www.bharatefiling.com/tax-audit/">Tax Audit</a></li>
-          <li><a href="https://www.bharatefiling.com/income-tax-notice/">Income Tax Notice</a></li>
         </ul></nav>
-        <nav aria-label="GST"><h4>GST</h4><ul>
+        <nav aria-labelledby="fd-f2"><h3 id="fd-f2">Business</h3><ul>
           <li><a href="https://www.bharatefiling.com/gst-registration/">GST Registration</a></li>
-          <li><a href="https://www.bharatefiling.com/product/gst-return-filing-gstr-1-gstr-3b/">GST Return Filing</a></li>
-          <li><a href="https://www.bharatefiling.com/product/gst-annual-return-filing-gstr-9/">GST Annual Return</a></li>
-          <li><a href="https://www.bharatefiling.com/product/gst-revocation-registration/">GST Revocation</a></li>
-        </ul></nav>
-        <nav aria-label="Start a business"><h4>Start a Business</h4><ul>
-          <li><a href="https://www.bharatefiling.com/business-registration/">Business Registration</a></li>
-          <li><a href="https://www.bharatefiling.com/product/startup-india/">Startup India</a></li>
-          <li><a href="https://www.bharatefiling.com/msme-udyam-registration/">MSME / Udyam</a></li>
+          <li><a href="https://www.bharatefiling.com/product/gst-return-filing-gstr-1-gstr-3b/">GST Returns</a></li>
+          <li><a href="https://www.bharatefiling.com/business-registration/">Registration</a></li>
           <li><a href="https://www.bharatefiling.com/compliance/">Compliance</a></li>
         </ul></nav>
-        <nav aria-label="Company"><h4>Company</h4><ul>
-          <li><a href="https://www.bharatefiling.com/about-us/">About us</a></li>
+        <nav aria-labelledby="fd-f3"><h3 id="fd-f3">Company</h3><ul>
+          <li><a href="https://www.bharatefiling.com/about-us/">About</a></li>
           <li><a href="https://www.bharatefiling.com/contact-us/">Contact</a></li>
-          <li><a href="https://www.bharatefiling.com/privacy-policy/">Privacy policy</a></li>
-          <li><a href="https://www.bharatefiling.com/refund-policy/">Refund policy</a></li>
+          <li><a href="https://www.bharatefiling.com/privacy-policy/">Privacy</a></li>
+          <li><a href="https://www.bharatefiling.com/refund-policy/">Refunds</a></li>
         </ul></nav>
       </div>
-      <p class="fd-disclaimer">Based on Chapter IV of the Finance Act, 2026, the FAST-DS Rules, 2026 (Notification No. 114/2026) and the official FAQs. Bharat e-Filing is a private professional-services firm, not affiliated with the Income Tax Department. This page is general guidance; the category and amount for your case are confirmed only after review. © 2026 Bharat e-Filing.</p>
+      <p class="fd-disclaimer">Based on the Finance Act, 2026, Notification 114/2026 and the official FAQs. Bharat e-Filing is not affiliated with the Income Tax Department. © 2026 Bharat e-Filing.</p>
     </div>
   </footer>
 
-  <!-- ================= FLOATING WHATSAPP ================= -->
-  <div class="fd-wa-float" data-fd-wa>
-    <a class="fd-wa-card" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="wa_card">
+  <!-- Floating WhatsApp (desktop) -->
+  <div class="fd-wa" data-fd-wa>
+    <a class="fd-wa__card" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="wa_card">
       <span class="fd-qr">{{QR}}<span class="fd-qr__logo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-wa" /></svg></span></span>
-      <span><small><i class="fd-online"></i>Online now</small><strong>Scan or tap to chat on WhatsApp</strong></span>
+      <span><small>Scan or tap</small><strong>Chat with a CA on WhatsApp</strong></span>
     </a>
-    <button type="button" class="fd-wa-x" data-fd-wa-min><span class="fd-sr">Minimise WhatsApp card</span><span aria-hidden="true">×</span></button>
-    <a class="fd-wa-bubble" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="wa_bubble"><span class="fd-sr">Chat on WhatsApp</span><svg width="30" height="30" aria-hidden="true"><use href="#fd-i-wa" /></svg><span class="fd-badge" aria-hidden="true">1</span></a>
+    <button type="button" class="fd-wa__x" data-fd-wa-min><span class="fd-sr">Minimise</span><span aria-hidden="true">×</span></button>
+    <a class="fd-wa__bubble" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="wa_bubble"><span class="fd-sr">Chat on WhatsApp</span><svg width="30" height="30" aria-hidden="true"><use href="#fd-i-wa" /></svg></a>
   </div>
 
-  <!-- Mobile action bar -->
+  <!-- Mobile bar -->
   <div class="fd-bar">
     <a class="fd-btn fd-btn--wa" href="https://wa.me/919351466977?text=Hi%20Bharat%20e-Filing%2C%20I%20want%20a%20free%20FAST-DS%202026%20eligibility%20check." target="_blank" rel="noopener" data-fd-track="bar_whatsapp"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-wa" /></svg>WhatsApp</a>
-    <a class="fd-btn fd-btn--orange fd-shine" href="#fd-consult" data-fd-track="bar_cta">Free check</a>
+    <a class="fd-btn fd-btn--cta fd-shine" href="#fd-consult" data-fd-track="bar_cta">Free check</a>
   </div>
 </div>
