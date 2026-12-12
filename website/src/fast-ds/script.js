@@ -211,37 +211,29 @@
     });
   }
 
-  /* ---- Email documents: opens the visitor's email app with a drafted message ---- */
-  var mailBtn = root.querySelector("#fd-mail-btn");
-  if (mailBtn) {
-    var subject = "FAST-DS 2026 – free eligibility check";
-    var body = [
-      "Hello Bharat e-Filing team,",
-      "",
-      "I would like a free eligibility check under the Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026 (FAST-DS).",
-      "",
-      "My details:",
-      "Name:",
-      "Mobile / WhatsApp:",
-      "City:",
-      "Company:",
-      "Broker / stock plan platform:",
-      "Holdings (RSUs / ESOPs / ESPP / foreign bank account / other):",
-      "Residential status and ITRs filed:",
-      "Approximate value on 31 March 2026:",
-      "Was the RSU / ESOP perquisite taxed in Form 16? (Yes / No):",
-      "",
-      "I have attached:",
-      "- Broker statements and transaction history",
-      "- Form 16 for the years of vesting",
-      "- ITRs filed",
-      "",
-      "Please let me know whether I am eligible, the category, and the amount payable.",
-      "",
-      "Thank you,",
-    ].join("\n");
-    mailBtn.href = "mailto:info@bharatefiling.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-  }
+  /* ---- Copy email address ---- */
+  root.querySelectorAll("[data-fd-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-fd-copy"),
+        label = btn.textContent;
+      function done(ok) {
+        btn.textContent = ok ? "Copied" : text;
+        setTimeout(function () {
+          btn.textContent = label;
+        }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () {
+            done(true);
+          },
+          function () {
+            done(false);
+          },
+        );
+      } else done(false);
+    });
+  });
 
   /* ---- Broker tabs (keyboard: arrow keys) ---- */
   var tabs = Array.prototype.slice.call(root.querySelectorAll(".fd-tabs [role='tab']"));

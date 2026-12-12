@@ -50,6 +50,25 @@ def mark():
     return s.strip()
 
 body = read("body.html")
+
+# Email links are written into the HTML so they work even if scripts are blocked
+from urllib.parse import quote
+MAIL_TO = "info@bharatefiling.com"
+MAIL_SUBJECT = "FAST-DS 2026 – free eligibility check"
+MAIL_BODY = "\n".join([
+    "Hello Bharat e-Filing team,", "",
+    "I would like a free eligibility check under FAST-DS 2026.", "",
+    "Name:", "Mobile / WhatsApp:", "Company:", "Broker:",
+    "Holdings (RSUs / ESOPs / ESPP / foreign bank account / other):",
+    "ITR filed as (resident / RNOR / non-resident / not filed):",
+    "Approximate value on 31 March 2026:", "",
+    "Attached: broker statements, Form 16 for vesting years, ITRs.", "",
+    "Thank you,"])
+q = lambda t: quote(t, safe="")
+mailto = f"mailto:{MAIL_TO}?subject={q(MAIL_SUBJECT)}&body={q(MAIL_BODY)}"
+gmail = f"https://mail.google.com/mail/?view=cm&fs=1&to={MAIL_TO}&su={q(MAIL_SUBJECT)}&body={q(MAIL_BODY)}"
+outlook = f"https://outlook.live.com/mail/0/deeplink/compose?to={MAIL_TO}&subject={q(MAIL_SUBJECT)}&body={q(MAIL_BODY)}"
+body = body.replace("{{MAILTO}}", html.escape(mailto)).replace("{{GMAIL}}", html.escape(gmail)).replace("{{OUTLOOK}}", html.escape(outlook))
 body = body.replace("{{LOGO}}", logo).replace("{{QR}}", qr).replace("{{DOC_BASE}}", DOC_BASE)
 while "{{MARK}}" in body:
     body = body.replace("{{MARK}}", mark(), 1)

@@ -336,8 +336,13 @@
         <p class="fd-also">Also send: Form 16 for each vesting year and your ITRs.</p>
 
         <div class="fd-mailrow" id="fd-email">
-          <div><strong>Prefer email?</strong><span>Opens your email with a ready message to info@bharatefiling.com.</span></div>
-          <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="mailto:info@bharatefiling.com" data-fd-track="email_docs"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email documents</a>
+          <div><strong>Prefer email?</strong><span>A ready message to <b>info@bharatefiling.com</b>. Attach your documents and send.</span></div>
+          <div class="fd-mailbtns">
+            <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="{{MAILTO}}" data-fd-track="email_app"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email app</a>
+            <a class="fd-btn fd-btn--line" href="{{GMAIL}}" target="_blank" rel="noopener" data-fd-track="email_gmail">Gmail</a>
+            <a class="fd-btn fd-btn--line" href="{{OUTLOOK}}" target="_blank" rel="noopener" data-fd-track="email_outlook">Outlook</a>
+            <button type="button" class="fd-btn fd-btn--line" data-fd-copy="info@bharatefiling.com" data-fd-track="email_copy">Copy address</button>
+          </div>
         </div>
       </div>
     </section>

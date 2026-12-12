@@ -994,6 +994,18 @@
   color: var(--ink-3);
   font-size: 15px;
 }
+#bef-fastds .fd-mailrow b {
+  color: var(--ink);
+  font-weight: 600;
+}
+#bef-fastds .fd-mailrow > div:first-child {
+  flex: 1 1 100%;
+}
+#bef-fastds .fd-mailbtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 
 /* Downloads */
 #bef-fastds .fd-docs li a {

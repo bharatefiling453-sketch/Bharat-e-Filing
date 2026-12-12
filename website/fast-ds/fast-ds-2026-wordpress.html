@@ -996,6 +996,18 @@
   color: var(--ink-3);
   font-size: 15px;
 }
+#bef-fastds .fd-mailrow b {
+  color: var(--ink);
+  font-weight: 600;
+}
+#bef-fastds .fd-mailrow > div:first-child {
+  flex: 1 1 100%;
+}
+#bef-fastds .fd-mailbtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 
 /* Downloads */
 #bef-fastds .fd-docs li a {
@@ -1767,8 +1779,13 @@
         <p class="fd-also">Also send: Form 16 for each vesting year and your ITRs.</p>
 
         <div class="fd-mailrow" id="fd-email">
-          <div><strong>Prefer email?</strong><span>Opens your email with a ready message to info@bharatefiling.com.</span></div>
-          <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="mailto:info@bharatefiling.com" data-fd-track="email_docs"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email documents</a>
+          <div><strong>Prefer email?</strong><span>A ready message to <b>info@bharatefiling.com</b>. Attach your documents and send.</span></div>
+          <div class="fd-mailbtns">
+            <a class="fd-btn fd-btn--navy" id="fd-mail-btn" href="mailto:info@bharatefiling.com?subject=FAST-DS%202026%20%E2%80%93%20free%20eligibility%20check&amp;body=Hello%20Bharat%20e-Filing%20team%2C%0A%0AI%20would%20like%20a%20free%20eligibility%20check%20under%20FAST-DS%202026.%0A%0AName%3A%0AMobile%20%2F%20WhatsApp%3A%0ACompany%3A%0ABroker%3A%0AHoldings%20%28RSUs%20%2F%20ESOPs%20%2F%20ESPP%20%2F%20foreign%20bank%20account%20%2F%20other%29%3A%0AITR%20filed%20as%20%28resident%20%2F%20RNOR%20%2F%20non-resident%20%2F%20not%20filed%29%3A%0AApproximate%20value%20on%2031%20March%202026%3A%0A%0AAttached%3A%20broker%20statements%2C%20Form%2016%20for%20vesting%20years%2C%20ITRs.%0A%0AThank%20you%2C" data-fd-track="email_app"><svg width="18" height="18" aria-hidden="true"><use href="#fd-i-mail" /></svg>Email app</a>
+            <a class="fd-btn fd-btn--line" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@bharatefiling.com&amp;su=FAST-DS%202026%20%E2%80%93%20free%20eligibility%20check&amp;body=Hello%20Bharat%20e-Filing%20team%2C%0A%0AI%20would%20like%20a%20free%20eligibility%20check%20under%20FAST-DS%202026.%0A%0AName%3A%0AMobile%20%2F%20WhatsApp%3A%0ACompany%3A%0ABroker%3A%0AHoldings%20%28RSUs%20%2F%20ESOPs%20%2F%20ESPP%20%2F%20foreign%20bank%20account%20%2F%20other%29%3A%0AITR%20filed%20as%20%28resident%20%2F%20RNOR%20%2F%20non-resident%20%2F%20not%20filed%29%3A%0AApproximate%20value%20on%2031%20March%202026%3A%0A%0AAttached%3A%20broker%20statements%2C%20Form%2016%20for%20vesting%20years%2C%20ITRs.%0A%0AThank%20you%2C" target="_blank" rel="noopener" data-fd-track="email_gmail">Gmail</a>
+            <a class="fd-btn fd-btn--line" href="https://outlook.live.com/mail/0/deeplink/compose?to=info@bharatefiling.com&amp;subject=FAST-DS%202026%20%E2%80%93%20free%20eligibility%20check&amp;body=Hello%20Bharat%20e-Filing%20team%2C%0A%0AI%20would%20like%20a%20free%20eligibility%20check%20under%20FAST-DS%202026.%0A%0AName%3A%0AMobile%20%2F%20WhatsApp%3A%0ACompany%3A%0ABroker%3A%0AHoldings%20%28RSUs%20%2F%20ESOPs%20%2F%20ESPP%20%2F%20foreign%20bank%20account%20%2F%20other%29%3A%0AITR%20filed%20as%20%28resident%20%2F%20RNOR%20%2F%20non-resident%20%2F%20not%20filed%29%3A%0AApproximate%20value%20on%2031%20March%202026%3A%0A%0AAttached%3A%20broker%20statements%2C%20Form%2016%20for%20vesting%20years%2C%20ITRs.%0A%0AThank%20you%2C" target="_blank" rel="noopener" data-fd-track="email_outlook">Outlook</a>
+            <button type="button" class="fd-btn fd-btn--line" data-fd-copy="info@bharatefiling.com" data-fd-track="email_copy">Copy address</button>
+          </div>
         </div>
       </div>
     </section>
@@ -2154,37 +2171,29 @@
     });
   }
 
-  /* ---- Email documents: opens the visitor's email app with a drafted message ---- */
-  var mailBtn = root.querySelector("#fd-mail-btn");
-  if (mailBtn) {
-    var subject = "FAST-DS 2026 – free eligibility check";
-    var body = [
-      "Hello Bharat e-Filing team,",
-      "",
-      "I would like a free eligibility check under the Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026 (FAST-DS).",
-      "",
-      "My details:",
-      "Name:",
-      "Mobile / WhatsApp:",
-      "City:",
-      "Company:",
-      "Broker / stock plan platform:",
-      "Holdings (RSUs / ESOPs / ESPP / foreign bank account / other):",
-      "Residential status and ITRs filed:",
-      "Approximate value on 31 March 2026:",
-      "Was the RSU / ESOP perquisite taxed in Form 16? (Yes / No):",
-      "",
-      "I have attached:",
-      "- Broker statements and transaction history",
-      "- Form 16 for the years of vesting",
-      "- ITRs filed",
-      "",
-      "Please let me know whether I am eligible, the category, and the amount payable.",
-      "",
-      "Thank you,",
-    ].join("\n");
-    mailBtn.href = "mailto:info@bharatefiling.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-  }
+  /* ---- Copy email address ---- */
+  root.querySelectorAll("[data-fd-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-fd-copy"),
+        label = btn.textContent;
+      function done(ok) {
+        btn.textContent = ok ? "Copied" : text;
+        setTimeout(function () {
+          btn.textContent = label;
+        }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () {
+            done(true);
+          },
+          function () {
+            done(false);
+          },
+        );
+      } else done(false);
+    });
+  });
 
   /* ---- Broker tabs (keyboard: arrow keys) ---- */
   var tabs = Array.prototype.slice.call(root.querySelectorAll(".fd-tabs [role='tab']"));
