@@ -60,6 +60,23 @@ faq_html = "\n".join(
             <div class="fd-a"><p>{html.escape(a, quote=False)}{(" <small>(" + html.escape(ref, quote=False) + ")</small>") if ref else ""}</p></div>
           </details>''' for q, a, ref in FAQ)
 body = body.replace("<!--FAQ-ITEMS-->", faq_html)
+
+# Company strip: "We handle RSUs and ESPPs from" (marks from Simple Icons, CC0; names alone where no mark exists)
+logos = json.load(open(os.path.join(HERE, "logos.json"), encoding="utf-8"))
+def slug(n):
+    return re.sub(r"[^a-z0-9]", "", n.lower())
+sym = "".join(f'<symbol id="fd-co-{slug(l["name"])}" viewBox="0 0 24 24"><path d="{l["path"]}"/></symbol>' for l in logos if l["path"])
+def items(hidden):
+    li = []
+    for l in logos:
+        mark = f'<svg width="22" height="22" aria-hidden="true"><use href="#fd-co-{slug(l["name"])}"/></svg>' if l["path"] else ""
+        li.append(f"<li>{mark}<span>{html.escape(l['name'], quote=False)}</span></li>")
+    aria = ' aria-hidden="true"' if hidden else ""
+    return f"<ul{aria}>" + "".join(li) + "</ul>"
+strip = (f'<svg width="0" height="0" style="position:absolute" aria-hidden="true">{sym}</svg>'
+         f'<section class="fd-logos" aria-label="Companies whose RSUs and ESPPs we handle"><p>We handle RSUs and ESPPs from</p>'
+         f'<div class="fd-logos__track">{items(False)}{items(True)}</div></section>')
+body = body.replace("<!--LOGOS-->", strip)
 assert "{{" not in body, re.findall(r"\{\{\w+\}\}", body)
 
 schema = {"@context": "https://schema.org", "@graph": [
